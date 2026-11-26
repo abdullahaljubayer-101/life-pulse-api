@@ -1,10 +1,10 @@
-# 💓 Life Pulse Server
+# 💓 Life Pulse API
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-A lightweight **REST API** for [Life Pulse](https://github.com/abdullahaljubayer-101/life-pulse), my productivity and lifestyle mobile app. It handles user accounts and to-dos, backed by MySQL. ⚡
+A lightweight **REST API** for [Life Pulse](https://github.com/abdullahaljubayer-101/life-pulse-productivity-app), my productivity and lifestyle mobile app. It handles user accounts and to-dos, backed by MySQL. ⚡
 
 ---
 
@@ -21,8 +21,8 @@ A lightweight **REST API** for [Life Pulse](https://github.com/abdullahaljubayer
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/abdullahaljubayer-101/life-pulse-server.git
-cd life-pulse-server
+git clone https://github.com/abdullahaljubayer-101/life-pulse-api.git
+cd life-pulse-api
 npm install
 ```
 
@@ -60,10 +60,16 @@ It starts on **http://localhost:8080**.
 ## 📁 Project structure
 
 ```text
-life-pulse-server/
+life-pulse-api/
 ├── app.js        # Express app and routes
 └── database.js   # MySQL connection pool and queries
 ```
+
+---
+
+## 🔗 Related repo
+
+- 📱 Mobile app: [life-pulse-productivity-app](https://github.com/abdullahaljubayer-101/life-pulse-productivity-app)
 
 ---
 
